@@ -1,6 +1,6 @@
 # Javascript guidelines i Opus
 
-Mål
+## Mål
 
 - Skrive kode som er lett å lese,
 - Som forklarer seg selv uten forkunnskap eller kjennskap til andre deler av koden,
