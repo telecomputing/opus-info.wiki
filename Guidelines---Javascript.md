@@ -14,3 +14,7 @@ Code that is independent from other code promotes reuse, and usually ensures tha
 Code that is easy to debug *will* be debugged and fixed, resulting in less errors overall. 
 
 Code that does not need lengthy explanations to be used, promotes reuse.
+
+## Conventions
+
+*TODO*
