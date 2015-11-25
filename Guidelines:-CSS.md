@@ -1,6 +1,7 @@
 # CSS Guidelines in Opus
 
-*Strive for consitency, flexibility, and sustainability - check out [this sweet clientside code guide](http://codeguide.co/)*
+## Goals
+Strive for consitency, flexibility, and sustainability - check out [this sweet clientside code guide](http://codeguide.co/).
 
 ##General
 ### *jsx-** CSS Class
