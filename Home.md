@@ -6,4 +6,5 @@ Information about the Opus suite of management software
 
 Guidelines
 
-- [[Javascript|Guidelines---Javascript]]
+- [[Javascript|Guidelines:-Javascript]]
+- [[CSS|Guidelines:-CSS]]
